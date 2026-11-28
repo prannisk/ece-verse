@@ -1,0 +1,38 @@
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    body { margin:0; background-color:#0F172A; color:#E2E8F0; font-family:Inter,sans-serif; background-image:linear-gradient(rgba(6,182,212,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(6,182,212,.045) 1px,transparent 1px); background-size:32px 32px; }
+    h1,h2,h3,.brand { font-family:'Space Grotesk',sans-serif; }
+    .glass { background:rgba(15,23,42,.86); backdrop-filter:blur(16px); border-bottom:1px solid rgba(51,65,85,.8); }
+    .surface { background:rgba(30,41,59,.92); border:1px solid #334155; }
+    .surface:hover { border-color:rgba(6,182,212,.65); box-shadow:0 12px 35px rgba(6,182,212,.08); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; border-radius:999px; padding:.85rem 1.15rem; font-weight:800; font-size:.9rem; transition:.2s; min-height:46px; text-align:center; }
+    .btn-amber { background:#F59E0B; color:#0F172A; } .btn-amber:hover { background:#fbbf24; transform:translateY(-1px); }
+    .btn-cyan { background:#06B6D4; color:#082f49; } .btn-cyan:hover { background:#22d3ee; }
+    .btn-outline { border:1px solid #0891b2; color:#67e8f9; } .btn-outline:hover { background:rgba(6,182,212,.1); }
+    .eyebrow { color:#67e8f9; letter-spacing:.13em; text-transform:uppercase; font-size:.72rem; font-weight:800; }
+    .section-wrap { width:min(1120px,calc(100% - 32px)); margin-inline:auto; }
+    .node { border:1px solid #475569; background:#172338; border-radius:12px; padding:10px 7px; text-align:center; font-size:.72rem; font-weight:700; min-width:0; transition:.2s; }
+    .node.active { border-color:#06B6D4; color:#a5f3fc; box-shadow:0 0 0 2px rgba(6,182,212,.12),0 0 20px rgba(6,182,212,.14); }
+    .node.done { border-color:#10B981; color:#6ee7b7; background:rgba(16,185,129,.08); }
+    .node.error { border-color:#ef4444; color:#fca5a5; background:rgba(239,68,68,.08); }
+    .codebox { font-family:'JetBrains Mono',monospace; font-size:11px; line-height:1.65; overflow-wrap:anywhere; white-space:pre-wrap; }
+    .tab-active { background:#06B6D4!important; color:#082f49!important; border-color:#06B6D4!important; }
+    .video-thumb { min-height:142px; position:relative; overflow:hidden; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#164e63,#1e293b 55%,#312e81); }
+    .video-thumb::before { content:""; position:absolute; inset:0; background:radial-gradient(circle at 25% 20%,rgba(34,211,238,.3),transparent 45%),linear-gradient(135deg,transparent 50%,rgba(245,158,11,.12)); }
+    .play { z-index:1; width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(15,23,42,.75);border:1px solid rgba(103,232,249,.7); }
+    .faq-answer { display:none; } .faq-item.open .faq-answer { display:block; } .faq-item.open .faq-chevron { transform:rotate(180deg); }
+    .toast { position:fixed; z-index:100; bottom:22px; left:50%; transform:translate(-50%,20px); opacity:0; pointer-events:none; background:#1e293b; border:1px solid #475569; color:#f8fafc; padding:13px 16px; border-radius:14px; width:min(92vw,440px); box-shadow:0 12px 35px #0008; transition:.25s; font-size:13px; }
+    .toast.show { opacity:1; transform:translate(-50%,0); }
+    .modal { display:none; } .modal.show { display:flex; }
+    .progress-fill { transition:width .25s ease; }
+    button:focus-visible,a:focus-visible,select:focus-visible { outline:2px solid #22d3ee; outline-offset:3px; }
+    @media(max-width:640px) { .section-wrap{width:min(100% - 24px,1120px)} .hero-title{font-size:2.55rem;line-height:1.05} .node{font-size:9px;padding:9px 3px} }
+
+/* Production polish: motion preferences, selection, scrollbar and resilient layouts. */
+::selection{background:rgba(6,182,212,.28);color:#ecfeff}
+:focus-visible{outline:2px solid #22d3ee;outline-offset:3px}
+img,svg{max-width:100%}
+section[id]{scroll-margin-top:88px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media(min-width:768px){.hero-title{letter-spacing:-.055em}}
