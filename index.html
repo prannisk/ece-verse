@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F172A" />
+  <meta name="color-scheme" content="dark" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NAMMA CIRCUIT — Short Circuit illa, Smart Circuit!" />
+  <meta property="og:description" content="Practical ECE, electronics and IT placement learning for the next generation of engineers." />
+  <meta property="og:site_name" content="NAMMA CIRCUIT" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta name="description" content="NAMMA CIRCUIT helps ECE, EEE and Diploma students bridge core electronics, IT placements and real-world backend engineering with practical Tanglish learning." />
+  <title>NAMMA CIRCUIT — Short Circuit illa, Smart Circuit!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { colors: {
+        navy: '#0F172A', slatecard: '#1E293B', line: '#334155',
+        cyanx: '#06B6D4', amberx: '#F59E0B', emeraldx: '#10B981'
+      }, fontFamily: {
+        heading: ['Space Grotesk','sans-serif'], sans: ['Inter','sans-serif'],
+        mono: ['JetBrains Mono','monospace'], tamil: ['Noto Sans Tamil','sans-serif']
+      }}}
+    };
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="glass fixed top-0 inset-x-0 z-50">
+    <div class="section-wrap h-[70px] flex items-center justify-between gap-3">
+      <a href="#home" class="flex items-center gap-2 min-w-0" aria-label="NAMMA CIRCUIT home">
+        <svg width="35" height="35" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M7 12h9l4 8h13M7 28h9l4-8M20 20V7" stroke="#06B6D4" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="7" cy="12" r="3" fill="#F59E0B"/><circle cx="7" cy="28" r="3" fill="#06B6D4"/><circle cx="33" cy="20" r="3" fill="#10B981"/><circle cx="20" cy="7" r="3" fill="#06B6D4"/>
+        </svg>
+        <span class="brand font-bold tracking-tight text-white text-lg sm:text-xl">NAMMA <span class="text-cyan-400">CIRCUIT</span></span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6 text-sm text-slate-300">
+        <a class="hover:text-cyan-300" href="#labs">Smart Lab</a><a class="hover:text-cyan-300" href="#videos">Videos</a><a class="hover:text-cyan-300" href="#free">Free Checklist</a><a class="hover:text-cyan-300" href="#kits">Survival Kits</a><a class="hover:text-cyan-300" href="#faq">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="#free" class="hidden sm:inline-flex btn btn-cyan !min-h-[39px] !py-2 !px-4 text-xs">Free Checklist (₹0)</a>
+        <button id="menuBtn" class="lg:hidden w-10 h-10 rounded-xl border border-slate-600 grid place-items-center text-cyan-300" aria-label="Open navigation menu" aria-expanded="false">
+          <svg id="menuIcon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileMenu" class="hidden lg:hidden section-wrap pb-4 grid grid-cols-2 gap-2 text-sm">
+      <a class="surface rounded-lg p-3" href="#labs">Smart Lab</a><a class="surface rounded-lg p-3" href="#videos">Videos</a><a class="surface rounded-lg p-3" href="#free">Free Checklist</a><a class="surface rounded-lg p-3" href="#kits">Survival Kits</a><a class="surface rounded-lg p-3 col-span-2" href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <main id="home" class="pt-[70px]">
+    <!-- SECTION 2: HERO -->
+    <section class="section-wrap pt-16 pb-16 sm:pt-24 sm:pb-24">
+      <div class="max-w-4xl mx-auto text-center">
+        <div class="inline-flex flex-wrap justify-center items-center gap-2 rounded-full border border-cyan-800 bg-cyan-950/50 px-4 py-2 text-xs text-cyan-200 mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Built by an ECE-to-IT Software Engineer <span class="text-slate-500">•</span> Tanglish + English
+        </div>
+        <h1 class="hero-title text-4xl sm:text-6xl font-bold tracking-tight text-white leading-[1.08]">Short Circuit illa,<br><span class="text-cyan-400">Smart Circuit!</span></h1>
+        <p class="mt-5 text-lg sm:text-2xl font-semibold text-slate-200">Core Electronics & Backend Engineering, Decoded for Placements.</p>
+        <p class="mt-5 max-w-3xl mx-auto text-sm sm:text-base leading-7 text-slate-400">ECE/EEE padichittu IT placements-ku epdi prepare aaguradhu-nu confusion-a? Textbook-la illadha real-world circuits, SQL, APIs, and enterprise backend logic-a simple Tanglish-la kathukonga.</p>
+        <div class="mt-8 flex flex-col sm:flex-row justify-center gap-3">
+          <a href="#free" class="btn btn-amber">Download Free 30-Day Checklist (₹0) <span aria-hidden="true">→</span></a>
+          <a href="#kits" class="btn btn-outline">Explore Placement Kits (₹299)</a>
+        </div>
+        <div class="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-3 text-left">
+          <div class="surface rounded-2xl p-4"><div class="text-cyan-300 text-xl mb-1">◎</div><div class="font-bold text-white">100% Tanglish + English</div><p class="text-xs text-slate-400 mt-1">Understand first. Then explain professionally.</p></div>
+          <div class="surface rounded-2xl p-4"><div class="text-emerald-300 text-xl mb-1">⌘</div><div class="font-bold text-white">Real Enterprise Logic</div><p class="text-xs text-slate-400 mt-1">Learn how production systems actually connect.</p></div>
+          <div class="surface rounded-2xl p-4"><div class="text-amber-300 text-xl mb-1">⚡</div><div class="font-bold text-white">Zero Fluff, Practical Notes</div><p class="text-xs text-slate-400 mt-1">Focused learning for interviews and the first job.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: FOUNDER STORY -->
+    <section class="section-wrap py-14 border-t border-slate-800" id="story">
+      <div class="max-w-3xl mx-auto text-center mb-8"><p class="eyebrow">The story behind the circuit</p><h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Why I Started NAMMA CIRCUIT</h2></div>
+      <div class="surface rounded-3xl p-6 sm:p-9">
+        <p class="text-slate-300 leading-8 text-sm sm:text-base">Naanum unga maadhiri oru ECE graduate dhaan (KCT, Coimbatore). College mudichittu IT-la enter aagum podhu .NET, Azure, bench period pressure, apram real-time banking transaction pipelines-la Scala code ezhudhum podhu dhaan oru vishayam purinjadhu: college syllabus-kum company expectations-kum naduvula periya gap irukku. Andha gap-a fill panna dhaan <strong class="text-cyan-300">NAMMA CIRCUIT.</strong></p>
+        <p class="mt-4 text-slate-400 text-sm leading-7">Inga concepts-a memorize panna mattum illa. Why it works, where it fits, and interview-la epdi explain pannanum-nu practical-a connect pannuvom.</p>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-8">
+          <div class="rounded-xl bg-slate-900/70 border border-slate-700 p-4"><span class="text-cyan-300 text-xs font-bold">01</span><p class="font-semibold text-sm mt-2">Core ECE Foundation</p><p class="text-xs text-slate-500 mt-1">Circuits, signals & systems</p></div>
+          <div class="rounded-xl bg-slate-900/70 border border-slate-700 p-4"><span class="text-cyan-300 text-xs font-bold">02</span><p class="font-semibold text-sm mt-2">IT Stack & Bench Survival</p><p class="text-xs text-slate-500 mt-1">.NET, Azure & learning habits</p></div>
+          <div class="rounded-xl bg-slate-900/70 border border-slate-700 p-4"><span class="text-cyan-300 text-xs font-bold">03</span><p class="font-semibold text-sm mt-2">Enterprise Banking Pipelines</p><p class="text-xs text-slate-500 mt-1">Data flow & transaction logic</p></div>
+          <div class="rounded-xl bg-slate-900/70 border border-slate-700 p-4"><span class="text-emerald-300 text-xs font-bold">04</span><p class="font-semibold text-sm mt-2">Helping Juniors Crack It</p><p class="text-xs text-slate-500 mt-1">Learn it. Build it. Explain it.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SMART LABS -->
+    <section class="section-wrap py-16 border-t border-slate-800" id="labs">
+      <div class="text-center mb-8"><p class="eyebrow">Touch. Experiment. Understand.</p><h2 class="text-3xl sm:text-4xl font-bold mt-2 text-white">Interactive Smart Circuit Labs</h2><p class="text-slate-400 mt-3 text-sm">Concept-a just read panna vendam. Browser-la run panni paarunga.</p></div>
+      <div class="surface rounded-3xl p-4 sm:p-7">
+        <div class="flex flex-wrap gap-2 mb-6">
+          <button class="lab-tab tab-active rounded-full px-4 py-2 text-sm border border-slate-600" data-tab="pipeline">Transaction Pipeline</button>
+          <button class="lab-tab rounded-full px-4 py-2 text-sm border border-slate-600 text-slate-300" data-tab="signal">Phone Rotation Signal Lab</button>
+        </div>
+        <div id="pipelinePanel">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-5">
+            <div><h3 class="text-xl font-bold text-white">Enterprise Transaction Pipeline Simulator</h3><p class="text-xs text-slate-400 mt-1">Input Payload → Parser → Merger → Enricher → Rule Engine → Txn Service</p></div>
+            <label class="text-xs text-slate-400">Choose scenario
+              <select id="scenario" class="block mt-1 w-full sm:w-[290px] rounded-xl bg-slate-900 border border-slate-600 text-slate-100 px-3 py-2.5 text-sm">
+                <option value="valid">Valid UPI Kit Purchase (₹299)</option><option value="review">High-Value Cross-Border Card Swipe</option><option value="malformed">Malformed Transaction Payload</option>
+              </select>
+            </label>
+          </div>
+          <div class="grid grid-cols-3 sm:grid-cols-6 gap-2" id="pipelineNodes">
+            <div class="node">1<br>Input Payload</div><div class="node">2<br>Parser</div><div class="node">3<br>Merger</div><div class="node">4<br>Enricher</div><div class="node">5<br>Rule Engine</div><div class="node">6<br>Txn Service</div>
+          </div>
+          <div class="flex flex-wrap gap-2 mt-5">
+            <button id="stepBtn" class="btn btn-cyan !rounded-xl !px-4">Step Next →</button><button id="autoBtn" class="btn btn-outline !rounded-xl !px-4">Auto-Run Pipeline</button><button id="resetBtn" class="btn border border-slate-600 text-slate-300 !rounded-xl !px-4">Reset</button>
+          </div>
+          <div class="grid lg:grid-cols-2 gap-4 mt-5">
+            <div class="rounded-2xl bg-slate-950/70 border border-slate-700 p-4"><div class="eyebrow mb-2">Live component explanation</div><p id="pipelineExplanation" class="text-sm leading-7 text-slate-300" aria-live="polite">Scenario select pannitu “Step Next” click pannunga. Each stage-la data epdi transform aagudhu-nu paakalaam.</p><div id="pipelineStatus" class="text-xs text-cyan-300 mt-3">Ready • Waiting for input</div></div>
+            <div class="rounded-2xl bg-slate-950/70 border border-slate-700 p-4 min-w-0"><div class="eyebrow mb-2">Transaction object state</div><pre id="pipelineJson" class="codebox text-emerald-200" aria-live="polite">{
+  "status": "NOT_STARTED",
+  "message": "Press Step Next to begin"
+}</pre></div>
+          </div>
+        </div>
+        <div id="signalPanel" class="hidden">
+          <div class="grid lg:grid-cols-2 gap-6 items-center">
+            <div><h3 class="text-xl font-bold text-white">How Does Your Phone Know You Rotated It?</h3><p class="text-sm text-slate-400 mt-2 leading-6">Phone-a landscape-ku thiruppumbodhu screen-um rotate aagudhu. Behind the scenes, sensor physics + digital conversion + OS software work together.</p>
+              <div class="flex flex-wrap gap-2 mt-5"><button class="tilt-btn btn btn-outline !rounded-xl" data-angle="0">Portrait 0°</button><button class="tilt-btn btn btn-outline !rounded-xl" data-angle="90">Landscape 90°</button><button class="tilt-btn btn btn-outline !rounded-xl" data-angle="180">Upside Down 180°</button></div>
+              <p id="tiltExplanation" class="mt-4 text-sm text-cyan-100 leading-7" aria-live="polite">Portrait mode selected. Accelerometer gravity direction-a measure pannum; OS adha use panni display orientation decide pannum.</p>
+            </div>
+            <div class="flex justify-center py-4"><div id="phone" class="w-28 h-52 rounded-[25px] border-[5px] border-slate-400 bg-slate-950 p-2 shadow-2xl transition-transform duration-500" style="transform:rotate(0deg)"><div class="h-full rounded-[17px] bg-gradient-to-br from-cyan-950 via-slate-800 to-indigo-950 flex flex-col items-center justify-center text-center"><div class="w-8 h-1 rounded-full bg-slate-500 mb-5"></div><span class="text-2xl">⌁</span><span class="text-[9px] text-cyan-200 mt-2">SMART CIRCUIT</span><span id="phoneAngle" class="text-[10px] text-white mt-1">0°</span></div></div></div>
+          </div>
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-2 mt-6" id="signalNodes">
+            <div class="node done">MEMS<br>Accelerometer<br><small>X / Y / Z</small></div><div class="node">ADC<br><small>Analog → Digital</small></div><div class="node">I²C Bus<br><small>Interrupt</small></div><div class="node">OS Window Manager<br><small>UI Rotation</small></div>
+          </div>
+          <div class="mt-4 rounded-xl bg-slate-950/70 border border-slate-700 p-4 text-xs leading-6 text-slate-400"> <strong class="text-cyan-300">ECE connection:</strong> MEMS sensor-la tiny mechanical structure acceleration-ku respond pannum. Sensor output digital reading-a convert aagum; I²C-la processor receive pannum. OS orientation logic decide panni UI-a rotate pannum. <strong class="text-white">Physics → Electronics → Embedded interface → Software.</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: VIDEO HUB -->
+    <section class="section-wrap py-16 border-t border-slate-800" id="videos">
+      <div class="text-center mb-8"><p class="eyebrow">Watch. Learn. Laugh. Repeat.</p><h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Watch & Learn Hub</h2><p class="text-sm text-slate-400 mt-3">NAMMA CIRCUIT brings tech + career clarity. <strong class="text-amber-300">TWIST MELA TWIST-U!</strong> brings the IT-life comedy.</p></div>
+      <div class="flex flex-wrap justify-center gap-2 mb-6" id="videoFilters">
+        <button class="filter-btn tab-active border border-slate-600 rounded-full px-4 py-2 text-xs" data-filter="all">All (6)</button><button class="filter-btn border border-slate-600 rounded-full px-4 py-2 text-xs text-slate-300" data-filter="roadmap">ECE-to-IT Roadmap</button><button class="filter-btn border border-slate-600 rounded-full px-4 py-2 text-xs text-slate-300" data-filter="backend">Backend & SQL</button><button class="filter-btn border border-slate-600 rounded-full px-4 py-2 text-xs text-slate-300" data-filter="comedy">IT Life Comedy</button>
+      </div>
+      <div id="videoGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <button class="video-card surface rounded-2xl overflow-hidden text-left" data-category="roadmap" data-video="0"><div class="video-thumb"><span class="absolute top-3 left-3 text-[10px] bg-slate-950/70 rounded-full px-2 py-1">0:45</span><span class="play">▶</span><span class="absolute bottom-3 left-3 text-xs font-bold">ECE → IT</span></div><div class="p-4"><span class="eyebrow">ECE-to-IT Roadmap</span><h3 class="font-bold text-white mt-2">ECE Project-a IT Interview-la Epdi Explain Pannanum?</h3><p class="text-xs text-slate-400 mt-2">Your project story-a problem, architecture, role and result format-la present pannunga.</p></div></button>
+        <button class="video-card surface rounded-2xl overflow-hidden text-left" data-category="backend" data-video="1"><div class="video-thumb" style="background:linear-gradient(135deg,#164e63,#14532d,#1e293b)"><span class="absolute top-3 left-3 text-[10px] bg-slate-950/70 rounded-full px-2 py-1">0:60</span><span class="play">▶</span><span class="absolute bottom-3 left-3 text-xs font-bold">SQL JOINS</span></div><div class="p-4"><span class="eyebrow">Backend & SQL</span><h3 class="font-bold text-white mt-2">SQL Joins-a 60 Seconds-la Marakkadha Maadhiri Kathukonga!</h3><p class="text-xs text-slate-400 mt-2">Tables relationship-a visual-a understand pannina joins easy.</p></div></button>
+        <button class="video-card surface rounded-2xl overflow-hidden text-left" data-category="roadmap" data-video="2"><div class="video-thumb" style="background:linear-gradient(135deg,#713f12,#1e293b,#164e63)"><span class="absolute top-3 left-3 text-[10px] bg-slate-950/70 rounded-full px-2 py-1">0:52</span><span class="play">▶</span><span class="absolute bottom-3 left-3 text-xs font-bold">BENCH SURVIVAL</span></div><div class="p-4"><span class="eyebrow">ECE-to-IT Roadmap</span><h3 class="font-bold text-white mt-2">Bench-la Ukkanthirukkum Podhu Freshers Pannura 3 Periya Thappu</h3><p class="text-xs text-slate-400 mt-2">Bench time-a passive waiting illa; measurable skill-building time-a maathunga.</p></div></button>
+        <button class="video-card surface rounded-2xl overflow-hidden text-left" data-category="roadmap" data-video="3"><div class="video-thumb" style="background:linear-gradient(135deg,#312e81,#164e63,#1e293b)"><span class="absolute top-3 left-3 text-[10px] bg-slate-950/70 rounded-full px-2 py-1">0:48</span><span class="play">▶</span><span class="absolute bottom-3 left-3 text-xs font-bold">SENSOR TO UI</span></div><div class="p-4"><span class="eyebrow">ECE-to-IT Roadmap</span><h3 class="font-bold text-white mt-2">Phone-ku Namma Phone-a Thiruppunom-nu Epdi Theriyudhu?</h3><p class="text-xs text-slate-400 mt-2">Accelerometer readings epdi mobile screen rotation-a trigger pannudhu-nu paarunga.</p></div></button>
+        <button class="video-card surface rounded-2xl overflow-hidden text-left" data-category="comedy" data-video="4"><div class="video-thumb" style="background:linear-gradient(135deg,#7f1d1d,#4c1d95,#1e293b)"><span class="absolute top-3 left-3 text-[10px] bg-slate-950/70 rounded-full px-2 py-1">0:35</span><span class="play">▶</span><span class="absolute bottom-3 left-3 text-xs font-bold">NIGHT SHIFT</span></div><div class="p-4"><span class="eyebrow text-amber-300">TWIST MELA TWIST-U!</span><h3 class="font-bold text-white mt-2">Night Shift-la Production Bug Vandha Fresher Reaction</h3><p class="text-xs text-slate-400 mt-2">“Small fix dhaan” nu start aagi full team wake-up call aagura moment.</p></div></button>
+        <button class="video-card surface rounded-2xl overflow-hidden text-left" data-category="backend" data-video="5"><div class="video-thumb" style="background:linear-gradient(135deg,#0f766e,#1e293b,#713f12)"><span class="absolute top-3 left-3 text-[10px] bg-slate-950/70 rounded-full px-2 py-1">0:58</span><span class="play">▶</span><span class="absolute bottom-3 left-3 text-xs font-bold">DATA PIPELINE</span></div><div class="p-4"><span class="eyebrow">Backend & SQL</span><h3 class="font-bold text-white mt-2">API, Parser, Rule Engine — Banking App Backend Epdi Work Aagudhu?</h3><p class="text-xs text-slate-400 mt-2">A transaction request passes through multiple checks before service processing.</p></div></button>
+      </div>
+    </section>
+
+    <!-- SECTION 6: FREE LEAD MAGNET -->
+    <section class="section-wrap py-16 border-t border-slate-800" id="free">
+      <div class="text-center mb-8"><p class="eyebrow">Start with ₹0. Build momentum.</p><h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Free Placement Checklist Vault</h2></div>
+      <div class="grid lg:grid-cols-2 gap-5 items-stretch">
+        <div class="surface rounded-3xl p-6 sm:p-8 flex flex-col justify-center">
+          <span class="inline-flex w-fit rounded-full bg-emerald-950 border border-emerald-800 px-3 py-1 text-xs text-emerald-300 font-bold">100% FREE • ₹0</span>
+          <h3 class="text-2xl font-bold text-white mt-4">The ECE-to-IT 30-Day Placement Checklist (PDF)</h3>
+          <p class="text-slate-400 text-sm leading-7 mt-4">2025 / 2026 / 2027 batch students-ku practical roadmap. Daily enna padikkanum, enna build pannanum, interview-la epdi explain pannanum-nu clear-a split pannirukkom.</p>
+          <ul class="text-sm text-slate-300 space-y-3 mt-5"><li>✓ OOPs, SQL and REST API fundamentals</li><li>✓ Core ECE project → software architecture mapping</li><li>✓ GitHub proof-of-work and mock interview tasks</li><li>✓ HR and behavioral answer preparation</li></ul>
+          <a data-config-link="freeChecklistPdfUrl" href="#free-checklist-download" class="btn btn-amber mt-7 w-full sm:w-fit">Download Free PDF Now (₹0) ↓</a>
+          <p class="text-xs text-slate-500 mt-3">No subscription. No payment details. Just a practical starting point.</p>
+        </div>
+        <div class="surface rounded-3xl p-6 sm:p-8">
+          <div class="flex justify-between items-start gap-3"><div><p class="eyebrow">Try a sample</p><h3 class="text-xl font-bold text-white mt-1">Your 30-Day Progress</h3></div><span id="progressText" class="text-cyan-300 font-bold text-sm">0%</span></div>
+          <div class="h-3 bg-slate-900 rounded-full overflow-hidden mt-5"><div id="progressBar" class="progress-fill h-full bg-gradient-to-r from-cyan-500 to-emerald-400 rounded-full" style="width:0%"></div></div>
+          <p class="text-xs text-slate-500 mt-2">Complete the five milestones to reach 100% sample progress.</p>
+          <div id="checklist" class="space-y-3 mt-6">
+            <label class="flex gap-3 items-start rounded-xl bg-slate-900/70 p-3 border border-slate-700"><input type="checkbox" class="task mt-1 accent-cyan-400 w-4 h-4"><span><strong class="text-sm text-white">Day 1–5: Master OOPs with Real-Life Analogies</strong><small class="block text-xs text-slate-400 mt-1">Class, object, inheritance, polymorphism and encapsulation.</small></span></label>
+            <label class="flex gap-3 items-start rounded-xl bg-slate-900/70 p-3 border border-slate-700"><input type="checkbox" class="task mt-1 accent-cyan-400 w-4 h-4"><span><strong class="text-sm text-white">Day 6–12: Top 15 SQL Queries & Joins</strong><small class="block text-xs text-slate-400 mt-1">Write queries; don't just watch someone else write them.</small></span></label>
+            <label class="flex gap-3 items-start rounded-xl bg-slate-900/70 p-3 border border-slate-700"><input type="checkbox" class="task mt-1 accent-cyan-400 w-4 h-4"><span><strong class="text-sm text-white">Day 13–20: Convert ECE Mini-Project into Software Architecture</strong><small class="block text-xs text-slate-400 mt-1">Explain inputs, processing, outputs, APIs and data flow.</small></span></label>
+            <label class="flex gap-3 items-start rounded-xl bg-slate-900/70 p-3 border border-slate-700"><input type="checkbox" class="task mt-1 accent-cyan-400 w-4 h-4"><span><strong class="text-sm text-white">Day 21–25: Build 1 REST API + GitHub Repo</strong><small class="block text-xs text-slate-400 mt-1">Create endpoints, test responses and document your work.</small></span></label>
+            <label class="flex gap-3 items-start rounded-xl bg-slate-900/70 p-3 border border-slate-700"><input type="checkbox" class="task mt-1 accent-cyan-400 w-4 h-4"><span><strong class="text-sm text-white">Day 26–30: Mock HR & Behavioral Answers in English</strong><small class="block text-xs text-slate-400 mt-1">Practice concise answers with real examples.</small></span></label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: STORE + FAQ + FOOTER -->
+    <section class="section-wrap py-16 border-t border-slate-800" id="kits">
+      <div class="text-center mb-8"><p class="eyebrow">Practical playbooks. One-time payment.</p><h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Placement Survival Kits</h2><p class="text-sm text-slate-400 mt-3">Choose your kit → Pay via UPI → Get your PDF download link instantly.</p></div>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-8">
+        <div class="surface rounded-xl p-4 text-center"><span class="text-cyan-300 font-bold">01</span><p class="text-sm font-semibold mt-1">Choose Your Kit</p></div><div class="surface rounded-xl p-4 text-center"><span class="text-cyan-300 font-bold">02</span><p class="text-sm font-semibold mt-1">Pay via GPay / PhonePe / UPI</p></div><div class="surface rounded-xl p-4 text-center"><span class="text-emerald-300 font-bold">03</span><p class="text-sm font-semibold mt-1">Instant PDF Download Link</p></div>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-5 items-stretch">
+        <article class="surface rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+          <span class="inline-flex rounded-full bg-amber-950 border border-amber-700 px-3 py-1 text-[10px] font-extrabold tracking-wide text-amber-300">MOST POPULAR FOR FRESHERS</span>
+          <div class="flex items-end gap-2 mt-5"><span class="text-5xl font-bold text-white">₹299</span><span class="text-sm text-slate-500 mb-2">one-time</span></div>
+          <h3 class="text-xl font-bold text-white mt-4">ECE-to-IT Placement & First-90-Days Survival Kit</h3><p class="text-sm text-slate-400 mt-2">Complete Tanglish + English Digital Playbook (30+ Pages PDF)</p>
+          <ul class="space-y-3 text-sm text-slate-300 mt-6"><li>✓ 20 Real IT Interview Q&As (Tanglish explanation + Formal English answer)</li><li>✓ SQL, OOPs & REST API Quick-Revision Cheat Sheets</li><li>✓ How to Explain Core ECE/EEE Projects to Software Interviewers</li><li>✓ First-90-Days & Bench Period Survival Roadmap</li></ul>
+          <a data-config-link="kit299CheckoutUrl" href="#buy-kit-299" class="btn btn-amber w-full mt-8">Buy Instantly via UPI — ₹299</a>
+        </article>
+        <article class="rounded-3xl p-6 sm:p-8 border border-cyan-600 bg-gradient-to-b from-cyan-950/50 to-slate-900 relative">
+          <span class="inline-flex rounded-full bg-cyan-950 border border-cyan-700 px-3 py-1 text-[10px] font-extrabold tracking-wide text-cyan-200">BEST VALUE • SAVE ₹199</span>
+          <div class="flex items-end gap-2 mt-5"><span class="text-5xl font-bold text-white">₹499</span><span class="text-sm text-slate-500 mb-2">one-time</span></div>
+          <h3 class="text-xl font-bold text-white mt-4">Complete Backend & Placement Career Combo</h3><p class="text-sm text-slate-400 mt-2">Everything in the ₹299 Kit + Enterprise Backend Crash Guide</p>
+          <ul class="space-y-3 text-sm text-slate-300 mt-6"><li>✓ Includes full ₹299 ECE-to-IT Survival Kit</li><li>✓ Backend & Transaction Pipeline Crash Guide (Parsers, APIs, Data Flow & System Design basics)</li><li>✓ ATS-Friendly ECE-to-IT Resume Template + Cold-DM Scripts</li><li>✓ Lifetime Free Updates to Both PDFs</li></ul>
+          <a data-config-link="bundle499CheckoutUrl" href="#buy-bundle-499" class="btn btn-cyan w-full mt-8">Get Complete Combo — ₹499</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap pb-16" id="faq">
+      <div class="max-w-3xl mx-auto"><div class="text-center mb-7"><p class="eyebrow">Clear answers. No confusion.</p><h2 class="text-3xl font-bold text-white mt-2">Frequently Asked Questions</h2></div>
+        <div class="space-y-3">
+          <div class="faq-item surface rounded-xl overflow-hidden"><button class="faq-question w-full p-4 text-left flex justify-between gap-3 items-center"><span class="font-semibold text-sm">Payment mudichadhum PDF epdi kidaikkum?</span><span class="faq-chevron transition">⌄</span></button><div class="faq-answer px-4 pb-4 text-sm leading-6 text-slate-400">Checkout provider (ownstreet / Peerseek / Topmate) payment confirmation-kku apram configured email, WhatsApp or success page moolama download link deliver pannum. Purchase panna munnaadi checkout page-la delivery method verify pannunga.</div></div>
+          <div class="faq-item surface rounded-xl overflow-hidden"><button class="faq-question w-full p-4 text-left flex justify-between gap-3 items-center"><span class="font-semibold text-sm">Idhu full-a Tamil-la irukkuma illa English-la irukkuma?</span><span class="faq-chevron transition">⌄</span></button><div class="faq-answer px-4 pb-4 text-sm leading-6 text-slate-400">Concept explanations simple Tanglish-la irukkum. Interview-la use panna vendiya technical terms and sample answers clear professional English-la kudukkappadum.</div></div>
+          <div class="faq-item surface rounded-xl overflow-hidden"><button class="faq-question w-full p-4 text-left flex justify-between gap-3 items-center"><span class="font-semibold text-sm">Naan 2nd/3rd year student or 2025/2026 passed-out—idhu enakku use aaguma?</span><span class="faq-chevron transition">⌄</span></button><div class="faq-answer px-4 pb-4 text-sm leading-6 text-slate-400">Yes. 2nd/3rd year students fundamentals and projects build panna use pannalaam. Final-year and passed-out students interview revision, project explanation and first-job preparation-ku use pannalaam.</div></div>
+          <div class="faq-item surface rounded-xl overflow-hidden"><button class="faq-question w-full p-4 text-left flex justify-between gap-3 items-center"><span class="font-semibold text-sm">Laptop illama mobile-la padikka mudiyuma?</span><span class="faq-chevron transition">⌄</span></button><div class="faq-answer px-4 pb-4 text-sm leading-6 text-slate-400">PDF notes mobile-friendly format-la design pannappadum. Reading and revision mobile-la possible; coding practice and project work-ku laptop access irundha better.</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 bg-slate-950/70">
+    <div class="section-wrap py-9 flex flex-col md:flex-row gap-6 justify-between">
+      <div><div class="brand font-bold text-xl text-white">NAMMA <span class="text-cyan-400">CIRCUIT</span></div><p class="text-sm text-slate-400 mt-2">Short Circuit illa, Smart Circuit!</p><p class="text-xs text-slate-600 mt-3">Practical ECE, IT placement and backend learning.</p></div>
+      <div class="flex flex-wrap gap-x-5 gap-y-3 text-sm text-slate-400"><a data-config-link="instagramUrl" href="https://instagram.com/namma.circuit" target="_blank" rel="noopener">Instagram</a><a data-config-link="youtubeUrl" href="https://youtube.com/@nammacircuit" target="_blank" rel="noopener">YouTube</a><a data-config-link="comedyChannelUrl" href="https://instagram.com" target="_blank" rel="noopener">TWIST MELA TWIST-U!</a><a data-config-link="githubRepoUrl" href="https://github.com/prannisk/ece-verse" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+    <div class="section-wrap border-t border-slate-800 py-4 text-xs text-slate-600 flex flex-col sm:flex-row justify-between gap-2"><span>© <span id="year"></span> NAMMA CIRCUIT. All rights reserved.</span><span>Built for learners who want to understand the circuit behind the career.</span></div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Storefront link launching soon! Check @nammacircuit on Instagram for instant access.</div>
+  <div id="videoModal" class="modal fixed inset-0 z-[80] bg-slate-950/90 p-4 items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="surface rounded-2xl w-full max-w-xl max-h-[90vh] overflow-y-auto p-5 sm:p-7 relative">
+      <button id="closeModal" class="absolute right-4 top-4 text-slate-400 hover:text-white text-2xl" aria-label="Close preview">×</button>
+      <p class="eyebrow">Video preview</p><h3 id="modalTitle" class="text-2xl font-bold text-white mt-2 pr-7"></h3><p id="modalSummary" class="text-sm text-slate-400 leading-7 mt-4"></p>
+      <h4 class="font-bold text-white mt-5">In this video</h4><ul id="modalPoints" class="list-disc pl-5 text-sm text-slate-300 space-y-2 mt-2"></ul>
+      <div class="flex flex-col sm:flex-row gap-2 mt-6"><a data-config-link="instagramUrl" href="https://instagram.com/namma.circuit" target="_blank" rel="noopener" class="btn btn-outline flex-1">Watch on Instagram</a><a data-config-link="youtubeUrl" href="https://youtube.com/@nammacircuit" target="_blank" rel="noopener" class="btn btn-cyan flex-1">Watch on YouTube</a></div>
+      <p class="text-[11px] text-slate-500 mt-3">Video links open the configured channel. Add individual reel URLs here when each video is published.</p>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
